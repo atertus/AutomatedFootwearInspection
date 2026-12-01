@@ -1,0 +1,19 @@
+# Shoe scanner (tested with Python 3.11 on Windows, CPU only)
+numpy>=2.0
+pillow>=10.4
+opencv-python>=4.10
+scipy>=1.13
+scikit-learn>=1.5
+networkx>=3.3
+pandas>=2.2
+torch>=2.4
+torchvision>=0.19
+transformers>=5.0          # CLIP, OWLv2 (and SAM 2 if you try cut-outs)
+
+# notebook (shoe_scanner.ipynb)
+matplotlib>=3.9
+ipykernel>=6.29
+jupyterlab>=4.2
+
+# only for shoe_pipeline.py (uploads to the dashboard)
+requests>=2.31

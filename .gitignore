@@ -1,0 +1,46 @@
+# ---- Python / notebooks ----
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ---- Photos and data: kept on disk, never uploaded ----
+# Rig captures may be covered by the Atlas AI NDA; web condition photos belong
+# to their owners; UT Zappos50K is for academic, non-commercial use only.
+*.jpg
+*.jpeg
+*.jfif
+*.png
+*.bmp
+*.webp
+*.zip
+5cameratest/
+capture_*/
+scan_*/
+photos/
+condition_photos/
+rig_crops/
+rig_labelled/
+rig_graded/
+zappos_labelled/
+catalogue/
+calib_lens/
+calib_table/
+calib_empty/
+rig_demo/
+results.json
+
+# pipeline: incoming photos, the local database, and settings that may hold a dashboard address
+inbox/
+store/
+pipeline_config.json
+
+# ---- Models: only the two small trained heads are kept ----
+*.npz
+!brand.npz
+!condition.npz
+
+# ---- ...but the calibration kit's own pictures are part of the project ----
+!calibration_kit/
+!calibration_kit/**

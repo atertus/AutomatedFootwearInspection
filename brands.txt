@@ -1,0 +1,24 @@
+# One brand per line. Lines starting with # are ignored.
+Nike
+Adidas
+Puma
+New Balance
+Asics
+Reebok
+Converse
+Vans
+Under Armour
+Skechers
+Hoka
+Brooks
+Saucony
+Salomon
+Timberland
+Dr. Martens
+Fila
+Jordan
+On Running
+Crocs
+Cole Haan
+Hoka
+Karhu
