@@ -44,3 +44,6 @@ pipeline_config.json
 # ---- ...but the calibration kit's own pictures are part of the project ----
 !calibration_kit/
 !calibration_kit/**
+
+# raw batches named by date (e.g. 20261123/)
+20[0-9][0-9][0-9][0-9][0-9][0-9]/

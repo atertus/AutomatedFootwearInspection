@@ -1201,8 +1201,9 @@ def import_corrections(report_csv, brands, labelled_dir=LABELLED_DIR, condition_
         print(f"Scanner's brand guess was right for {b_right}/{b_n} corrected shoes"
               " (optimistic if the brand model was trained on these shoes).")
     if c_n:
-        top = max(GRADES, key=lambda g: [r.get("correct_condition", "").strip() for r in rows].count(g))
-        base = sum((r.get("correct_condition") or "").strip() == top for r in rows)
+        typed = [_canon_grade(r.get("correct_condition") or "") for r in rows]
+        top = max(GRADES, key=typed.count)
+        base = typed.count(top)
         print(f"Scanner's condition grade was right for {c_right}/{c_n} ({c_right / c_n:.0%}), "
               f"within one grade {c_near}/{c_n}; always answering '{top}' would get {base}/{c_n}.")
     return {"brand_added": copied, "brand_already": already, "brand_right": b_right, "brand_checked": b_n,
