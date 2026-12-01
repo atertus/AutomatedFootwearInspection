@@ -87,14 +87,4 @@ Photos stay on the local disk and are excluded by `.gitignore`:
 - **Web listing photos sorted by grade:** `condition_photos/<grade>/`. These were used to train the current `condition.npz`.
 - **Optional UT Zappos50K sneaker copies:** `zappos_labelled/`, made with `import-zappos`. That dataset is licensed for academic, non-commercial use only.
 
-## Results so far
-These come from small samples: one capture of 36 shoes, of which 26–30 are labelled. Treat them as directions.
 
-| | Result |
-|---|---|
-| Brand, per shoe, held out of training | 48–54% with both opinions combined (23% names only, 28–35% trained model only) |
-| Condition, against 30 hand grades | 57% exact, 90% within one grade (always answering "good" gets 50%) |
-| Adding UT Zappos50K sneakers | No gain: catalogue photos look too unlike worn shoes on the rig |
-| Removing backgrounds (SAM 2 cut-outs) | No clear gain |
-
-The main limit is labelled rig data. About 150 hand-graded rig shoes should let a model trained on rig grades take over condition.
